@@ -167,3 +167,4 @@ template_stages — テンプレートのステージ定義
 ```
 
 スキーマは初回 API リクエスト時に `initSchema()` で自動作成されます。
+# todoapp
